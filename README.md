@@ -10,9 +10,33 @@
   <img alt="License" src="https://img.shields.io/badge/License-MIT%20(Scripts%20%26%20Docs)-blue" />
 </p>
 
+<p align="center">
+  <a href="media/videos/realme_to_xos_boot.mp4">
+    <img src="media/videos/xos_boot_preview.gif" alt="Realme Pad booting directly into Infinix XOS 16.3 (Android 16)" width="300" />
+  </a>
+  <br/>
+  <sub><b>Live Boot Preview:</b> Stock Realme bootloader logo → XOS 16.3 animation → Native Tablet Home Screen (Android 16 on Linux 4.14.186)<br/>
+  ▶️ <a href="media/videos/realme_to_xos_boot.mp4"><b>Watch Full Boot &amp; Hands-On Video (6.4 MB, muted MP4)</b></a></sub>
+</p>
+
+---
+
 Built by **[Gonaboyina Anand Kumar](https://anandgonaboyina.vercel.app/)** (B.Tech **EEE**, NIT Goa) as a deep-dive systems engineering project spanning **Android internals, binary/DEX reverse engineering, Linux kernel constraints, SELinux policy design, and release automation**.
 
-> **Note:** This repository contains **only original engineering scripts, patching tools, flashing automation, documentation, and curated UI screenshots**. No proprietary firmware images, vendor blobs, APKs, or private keys/keyboxes are redistributed here.
+> **Note:** This repository contains **only original engineering scripts, patching tools, flashing automation, documentation, curated UI screenshots, and compressed muted demo clips**. No proprietary firmware images, vendor blobs, APKs, or private keys/keyboxes are redistributed here.
+
+---
+
+## Ported UI Demo Videos *(Muted · Direct in Repo)*
+
+All clips are compressed H.264 (`+faststart`, **audio stripped**), cut & optimized for fast loading directly from GitHub:
+
+| Demo Clip | What It Shows | Size *(was)* | Watch |
+|---|---|---|---|
+| **Realme → XOS 16.3 Boot & Hands-On** | Trimmed to last ~3s of Realme logo → X animation → Infinix boot → Home Screen & UI | `6.4 MB` *(167 MB)* | [Play MP4](media/videos/realme_to_xos_boot.mp4) |
+| **XOS 16.3 Full UI Walkthrough** | Native 2-pane tablet Settings, AI tools, Game Space, Smart Panel, multitasking | `4.5 MB` *(80 MB)* | [Play MP4](media/videos/xos16_demo.mp4) |
+| **HiOS 16.3 Demo 1** | Settings, system menus, Wi-Fi, Android 16 verification | `710 KB` *(7.9 MB)* | [Play MP4](media/videos/hios16_demo_1.mp4) |
+| **HiOS 16.3 Demo 2** | Home screen, frosted Control Center, floating apps & responsiveness | `1.2 MB` *(22 MB)* | [Play MP4](media/videos/hios16_demo_2.mp4) |
 
 ---
 
@@ -122,8 +146,6 @@ flowchart TB
   </tr>
 </table>
 
-> **Demo Videos & Public Downloads:** Hosted externally on [SourceForge (`project-realmepad`)](https://sourceforge.net/projects/project-realmepad/files/) to keep this Git repository lightweight (`~2.6 MB`).
-
 ---
 
 ## Repository Structure
@@ -140,6 +162,7 @@ mt6768-android16-port/
 │   ├── image_builder/             # Linux 4.14 ext4 image, RRO overlay & APK builders
 │   └── flashers/                  # Windows (.bat) & Linux (.sh) safe flashing automation
 ├── media/
+│   ├── videos/                    # Muted, web-optimized boot & UI walkthrough videos + hero GIF
 │   ├── xos16/                     # Curated XOS 16.3 screenshots (serial redacted)
 │   └── hios16/                    # Curated HiOS 16.3 screenshots (serial redacted)
 ├── checksums/
@@ -165,7 +188,7 @@ Documenting root causes accurately matters as much as what works:
 - **Operating Systems & Embedded Linux:** Kernel/userspace ABI compatibility, `ext4`/`EROFS` internals, `cgroups`, `eBPF`, `SELinux` CIL policies, init RC scripting, `fastbootd` dynamic partitions
 - **Binary & Bytecode Engineering:** `ELF`/`readelf` dependency analysis, ARM64 disassembly/patching, `DEX-039` file format parsing/reindexing, `zipalign`, `APK`/RRO construction
 - **Systems Debugging:** `adb logcat`, `dmesg`, `tombstones`, `AVC` denial triage, `dex2oat64` verification, power/backlight hardware register profiling
-- **Automation & Tooling:** Python 3, Bash, Windows Batch, Git, SourceForge `rsync` over SSH `ControlMaster`, SHA-1 release verification
+- **Automation & Tooling:** Python 3, Bash, Windows Batch, FFmpeg media pipeline, Git, SourceForge `rsync` over SSH `ControlMaster`, SHA-1 release verification
 
 ---
 
