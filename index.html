@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Android 16 on Realme Pad (MT6768) — Demo Videos</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #3ddc84;
+      --link: #58a6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 36px 20px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.85rem; }
+    .sub { margin: 0 0 16px; color: var(--muted); }
+    .btn {
+      display: inline-block;
+      padding: 8px 14px;
+      margin: 0 8px 8px 0;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); color: #062112; border-color: var(--accent); }
+    main {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card.wide { grid-column: 1 / -1; }
+    video {
+      width: 100%;
+      max-height: 540px;
+      background: #000;
+      display: block;
+    }
+    .meta { padding: 14px 16px; }
+    .meta h2 { margin: 0 0 4px; font-size: 1.05rem; }
+    .meta p { margin: 0 0 8px; font-size: 0.9rem; color: var(--muted); }
+    .meta a { color: var(--link); font-size: 0.85rem; text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 16px 20px 36px;
+    }
+    footer a { color: var(--link); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Android 16 on Realme Pad (MT6768) — Live Demo Showcase</h1>
+    <p class="sub">XOS 16.3 (Infinix XPad 30 Native Tablet UI) &amp; HiOS 16.3 running on stock Android 11 vendor &amp; Linux 4.14.186. All videos are muted H.264 streams.</p>
+    <a class="btn primary" href="https://github.com/anandgonaboyina/mt6768-android16-port">← Back to GitHub Repo</a>
+    <a class="btn" href="https://sourceforge.net/projects/project-realmepad/files/">SourceForge Downloads</a>
+    <a class="btn" href="https://anandgonaboyina.vercel.app/">Portfolio</a>
+  </header>
+
+  <main>
+    <section class="card" id="boot">
+      <video controls muted playsinline preload="metadata" poster="media/xos16/xos_my_tablet.jpg">
+        <source src="media/videos/realme_to_xos_boot.mp4" type="video/mp4" />
+      </video>
+      <div class="meta">
+        <h2>Realme → XOS 16.3 Boot &amp; Hands-On</h2>
+        <p>Trimmed from t=8s (~3s stock Realme logo → X animation → Infinix boot → Home Screen &amp; UI). 6.4 MB · Muted.</p>
+        <a href="media/videos/realme_to_xos_boot.mp4">Direct MP4 stream ↗</a>
+      </div>
+    </section>
+
+    <section class="card wide" id="xos-demo">
+      <video controls muted playsinline preload="metadata" poster="media/xos16/xos_infinix_ai.jpg">
+        <source src="media/videos/xos16_demo.mp4" type="video/mp4" />
+      </video>
+      <div class="meta">
+        <h2>XOS 16.3 Full UI Walkthrough (Native Tablet UI)</h2>
+        <p>2-pane Settings, Infinix AI, Game Space, Smart Panel, Floating Windows &amp; Play Store. 4.5 MB · Muted.</p>
+        <a href="media/videos/xos16_demo.mp4">Direct MP4 stream ↗</a>
+      </div>
+    </section>
+
+    <section class="card" id="hios-demo-1">
+      <video controls muted playsinline preload="metadata" poster="media/hios16/hios_my_phone.jpg">
+        <source src="media/videos/hios16_demo_1.mp4" type="video/mp4" />
+      </video>
+      <div class="meta">
+        <h2>HiOS 16.3 Demo 1 — Settings &amp; System</h2>
+        <p>Wi-Fi, system menus, Android 16 verification on RMP2102. 710 KB · Muted.</p>
+        <a href="media/videos/hios16_demo_1.mp4">Direct MP4 stream ↗</a>
+      </div>
+    </section>
+
+    <section class="card" id="hios-demo-2">
+      <video controls muted playsinline preload="metadata" poster="media/hios16/hios_home.jpg">
+        <source src="media/videos/hios16_demo_2.mp4" type="video/mp4" />
+      </video>
+      <div class="meta">
+        <h2>HiOS 16.3 Demo 2 — Home &amp; Multitasking</h2>
+        <p>Frosted Control Center, floating apps &amp; UI responsiveness. 1.2 MB · Muted.</p>
+        <a href="media/videos/hios16_demo_2.mp4">Direct MP4 stream ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Built by <a href="https://anandgonaboyina.vercel.app/">Gonaboyina Anand Kumar</a> (B.Tech EEE, NIT Goa) ·
+    <a href="https://www.linkedin.com/in/anand-kumar-gonaboyina-b63946378/">LinkedIn</a> ·
+    <a href="https://t.me/project_realme_pad">Telegram</a>
+  </footer>
+</body>
+</html>

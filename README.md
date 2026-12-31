@@ -7,16 +7,18 @@
   <img alt="Kernel" src="https://img.shields.io/badge/Kernel-Linux%204.14.186%20(Non--GKI)-FCC624?logo=linux&logoColor=black" />
   <img alt="Platform" src="https://img.shields.io/badge/SoC-MediaTek%20MT6768%20%2F%20MT6769-0071C5" />
   <img alt="Python" src="https://img.shields.io/badge/Tooling-Python%203%20%7C%20Bash%20%7C%20Batch-3776AB?logo=python&logoColor=white" />
+  <img alt="Live Demo Page" src="https://img.shields.io/badge/Live%20Demo-Watch%20Videos-ff6b35?logo=githubpages&logoColor=white" />
   <img alt="License" src="https://img.shields.io/badge/License-MIT%20(Scripts%20%26%20Docs)-blue" />
 </p>
 
 <p align="center">
-  <a href="media/videos/realme_to_xos_boot.mp4">
+  <a href="https://anandgonaboyina.github.io/mt6768-android16-port/#boot">
     <img src="media/videos/xos_boot_preview.gif" alt="Realme Pad booting directly into Infinix XOS 16.3 (Android 16)" width="300" />
   </a>
   <br/>
   <sub><b>Live Boot Preview:</b> Stock Realme bootloader logo → XOS 16.3 animation → Native Tablet Home Screen (Android 16 on Linux 4.14.186)<br/>
-  ▶️ <a href="media/videos/realme_to_xos_boot.mp4"><b>Watch Full Boot &amp; Hands-On Video (6.4 MB, muted MP4)</b></a></sub>
+  ▶️ <a href="https://anandgonaboyina.github.io/mt6768-android16-port/#boot"><b>Watch Full Boot &amp; Hands-On Video (6.4 MB, muted)</b></a> ·
+  <a href="https://anandgonaboyina.github.io/mt6768-android16-port/"><b>Open All Demo Videos</b></a></sub>
 </p>
 
 ---
@@ -27,16 +29,16 @@ Built by **[Gonaboyina Anand Kumar](https://anandgonaboyina.vercel.app/)** (B.Te
 
 ---
 
-## Ported UI Demo Videos *(Muted · Direct in Repo)*
+## Ported UI Demo Videos *(Muted · Streams Directly in Browser)*
 
-All clips are compressed H.264 (`+faststart`, **audio stripped**), cut & optimized for fast loading directly from GitHub:
+All clips are muted H.264 (`+faststart`) hosted via **[GitHub Pages (`video/mp4`)](https://anandgonaboyina.github.io/mt6768-android16-port/)** so they play directly in your browser without opening GitHub's code viewer:
 
 | Demo Clip | What It Shows | Size *(was)* | Watch |
 |---|---|---|---|
-| **Realme → XOS 16.3 Boot & Hands-On** | Trimmed to last ~3s of Realme logo → X animation → Infinix boot → Home Screen & UI | `6.4 MB` *(167 MB)* | [Play MP4](media/videos/realme_to_xos_boot.mp4) |
-| **XOS 16.3 Full UI Walkthrough** | Native 2-pane tablet Settings, AI tools, Game Space, Smart Panel, multitasking | `4.5 MB` *(80 MB)* | [Play MP4](media/videos/xos16_demo.mp4) |
-| **HiOS 16.3 Demo 1** | Settings, system menus, Wi-Fi, Android 16 verification | `710 KB` *(7.9 MB)* | [Play MP4](media/videos/hios16_demo_1.mp4) |
-| **HiOS 16.3 Demo 2** | Home screen, frosted Control Center, floating apps & responsiveness | `1.2 MB` *(22 MB)* | [Play MP4](media/videos/hios16_demo_2.mp4) |
+| **Realme → XOS 16.3 Boot & Hands-On** | Trimmed to last ~3s of Realme logo → X animation → Infinix boot → Home Screen & UI | `6.4 MB` *(167 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#boot) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/realme_to_xos_boot.mp4) |
+| **XOS 16.3 Full UI Walkthrough** | Native 2-pane tablet Settings, AI tools, Game Space, Smart Panel, multitasking | `4.5 MB` *(80 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#xos-demo) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/xos16_demo.mp4) |
+| **HiOS 16.3 Demo 1** | Settings, system menus, Wi-Fi, Android 16 verification | `710 KB` *(7.9 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-1) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_1.mp4) |
+| **HiOS 16.3 Demo 2** | Home screen, frosted Control Center, floating apps & responsiveness | `1.2 MB` *(22 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-2) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_2.mp4) |
 
 ---
 
