@@ -84,13 +84,24 @@
 <body>
   <header>
     <h1>Android 16 on Realme Pad (MT6768) — Live Demo Showcase</h1>
-    <p class="sub">XOS 16.3 (Infinix XPad 30 Native Tablet UI) &amp; HiOS 16.3 running on stock Android 11 vendor &amp; Linux 4.14.186. All videos are muted H.264 streams.</p>
+    <p class="sub">XOS 16.3 (Infinix XPad 30 Native Tablet UI) &amp; HiOS 16.3 running on stock Android 11 vendor &amp; Linux 4.14.186. UI demos are muted H.264 streams; the behind-the-scenes clip keeps its original music audio.</p>
     <a class="btn primary" href="https://github.com/anandgonaboyina/mt6768-android16-port">← Back to GitHub Repo</a>
     <a class="btn" href="https://sourceforge.net/projects/project-realmepad/files/">SourceForge Downloads</a>
     <a class="btn" href="https://anandgonaboyina.vercel.app/">Portfolio</a>
   </header>
 
   <main>
+    <section class="card wide" id="bts">
+      <video controls playsinline preload="metadata" poster="media/videos/bts_poster.jpg">
+        <source src="media/videos/behind_the_scenes.mp4" type="video/mp4" />
+      </video>
+      <div class="meta">
+        <h2>Behind the Scenes — Flashing &amp; Debugging Live (With Music Audio)</h2>
+        <p>Standing over the laptop flashing partitions → sitting down checking live logs on Realme Pad. 4.5 MB (was 287 MB 4K60) · 720p30 · Stereo AAC audio.</p>
+        <a href="media/videos/behind_the_scenes.mp4">Direct MP4 stream ↗</a>
+      </div>
+    </section>
+
     <section class="card" id="boot">
       <video controls muted playsinline preload="metadata" poster="media/xos16/xos_my_tablet.jpg">
         <source src="media/videos/realme_to_xos_boot.mp4" type="video/mp4" />

@@ -29,16 +29,25 @@ Built by **[Gonaboyina Anand Kumar](https://anandgonaboyina.vercel.app/)** (B.Te
 
 ---
 
-## Ported UI Demo Videos *(Muted · Streams Directly in Browser)*
+## Ported UI Demo Videos *(Streams Directly in Browser)*
 
-All clips are muted H.264 (`+faststart`) hosted via **[GitHub Pages (`video/mp4`)](https://anandgonaboyina.github.io/mt6768-android16-port/)** so they play directly in your browser without opening GitHub's code viewer:
+All clips are compressed H.264 (`+faststart`) hosted via **[GitHub Pages (`video/mp4`)](https://anandgonaboyina.github.io/mt6768-android16-port/)** so they play directly in your browser without opening GitHub's code viewer:
 
-| Demo Clip | What It Shows | Size *(was)* | Watch |
-|---|---|---|---|
-| **Realme → XOS 16.3 Boot & Hands-On** | Trimmed to last ~3s of Realme logo → X animation → Infinix boot → Home Screen & UI | `6.4 MB` *(167 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#boot) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/realme_to_xos_boot.mp4) |
-| **XOS 16.3 Full UI Walkthrough** | Native 2-pane tablet Settings, AI tools, Game Space, Smart Panel, multitasking | `4.5 MB` *(80 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#xos-demo) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/xos16_demo.mp4) |
-| **HiOS 16.3 Demo 1** | Settings, system menus, Wi-Fi, Android 16 verification | `710 KB` *(7.9 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-1) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_1.mp4) |
-| **HiOS 16.3 Demo 2** | Home screen, frosted Control Center, floating apps & responsiveness | `1.2 MB` *(22 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-2) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_2.mp4) |
+| Demo Clip | What It Shows | Audio | Size *(was)* | Watch |
+|---|---|---|---|---|
+| **Behind the Scenes — Live Flashing & Logs** | Standing over laptop flashing partitions → sitting down debugging logs on Realme Pad | 🔊 Music kept | `4.5 MB` *(287 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#bts) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/behind_the_scenes.mp4) |
+| **Realme → XOS 16.3 Boot & Hands-On** | Trimmed to last ~3s of Realme logo → X animation → Infinix boot → Home Screen & UI | Muted | `6.4 MB` *(167 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#boot) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/realme_to_xos_boot.mp4) |
+| **XOS 16.3 Full UI Walkthrough** | Native 2-pane tablet Settings, AI tools, Game Space, Smart Panel, multitasking | Muted | `4.5 MB` *(80 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#xos-demo) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/xos16_demo.mp4) |
+| **HiOS 16.3 Demo 1** | Settings, system menus, Wi-Fi, Android 16 verification | Muted | `710 KB` *(7.9 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-1) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_1.mp4) |
+| **HiOS 16.3 Demo 2** | Home screen, frosted Control Center, floating apps & responsiveness | Muted | `1.2 MB` *(22 MB)* | [Play Video](https://anandgonaboyina.github.io/mt6768-android16-port/#hios-demo-2) · [MP4](https://anandgonaboyina.github.io/mt6768-android16-port/media/videos/hios16_demo_2.mp4) |
+
+<p align="center">
+  <a href="https://anandgonaboyina.github.io/mt6768-android16-port/#bts">
+    <img src="media/videos/bts_poster.jpg" alt="Behind the scenes flashing XOS 16.3 onto Realme Pad" width="520" />
+  </a>
+  <br/>
+  <sub>▶️ <a href="https://anandgonaboyina.github.io/mt6768-android16-port/#bts"><b>Watch Behind-the-Scenes Flashing &amp; Debugging Reel (4.5 MB, with music)</b></a></sub>
+</p>
 
 ---
 
