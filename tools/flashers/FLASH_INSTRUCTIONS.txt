@@ -1,0 +1,64 @@
+====================================================================
+  PROJECT REALME PAD — XOS 16.3 (ANDROID 16) FLASHING GUIDE
+  Devices: Realme Pad RMP2102 (LTE) / RMP2103 (Wi-Fi)
+  Maintainer: Anand (@gAnandKumar) | https://t.me/project_realme_pad
+====================================================================
+
+1. PICK THE RIGHT SCRIPT FOR YOUR MODEL
+---------------------------------------
+- RMP2102 (LTE / 4G):   flash_RMP2102_LTE.bat   (Windows)
+- RMP2103 (Wi-Fi only): flash_RMP2103_WIFI.bat  (Windows)
+- Linux helper:         flash_all_in_one.sh     (Bash)
+
+NEVER cross-flash LTE and Wi-Fi vendor, boot, or firmware files!
+
+2. PREREQUISITES (WINDOWS)
+--------------------------
+1. Extract your ROM zip completely using 7-Zip or WinRAR (NO password).
+2. Keep the `.bat` file inside the SAME extracted folder alongside:
+   `system.img`, `product.img`, `vendor_*_ONLY.img`, `firmware\`, and
+   `optional_tools\`.
+3. Install Android Platform-Tools (`adb.exe` + `fastboot.exe`) and
+   MediaTek USB drivers (or place `fastboot.exe` / `adb.exe` next to
+   the `.bat` file).
+4. Bootloader must be UNLOCKED. Back up your files before a clean flash.
+
+3. FLASH MODES (WHEN YOU RUN THE .BAT)
+--------------------------------------
+- [1] FULL Clean Flash (MANDATORY FOR FIRST-TIME USERS!)
+      Flashes matching Stock Android 11 base + permanent TWRP
+      (with working fastbootd) + XOS 16.3 + clean data format.
+      Works from ANY stock OTA version — no intermediate stock boot!
+- [2] DIRTY Flash (UPDATE ONLY — keeps data & apps!)
+      Flashes `product.img` + `system.img` (+ selected `boot` image)
+      only. Leaves `vendor` and `userdata` untouched.
+- [3] Port Only Clean (wipes data)
+      Use only if you already flashed matching Stock A11 base + TWRP.
+
+4. ROOT OPTION (APATCH — LINUX 4.14)
+------------------------------------
+- [N] Non-Root (default): Flashes stock `firmware\boot.img`.
+      Recommended for normal / banking use.
+- [R] Rooted (APatch): Flashes `firmware\boot_root.img`
+      (`KernelPatch e00`). Fastboot cannot install APKs, so AFTER
+      first boot install:
+        optional_tools\APatch_11307.apk
+        optional_tools\KeyAttestation-v2.0.4-Vision.apk
+      Test SuperKey: Rmp2102Test1
+      SECURITY WARNING: Re-patch your stock `boot.img` inside APatch
+      Manager with your own private SuperKey for daily use!
+      Tip: In APatch -> SuperUser -> (⋮) -> "Show system apps" to see
+      and grant root to Kaorios Toolbox.
+
+5. SAFETY & TROUBLESHOOTING
+---------------------------
+- NEVER touches: `preloader`, `nvram`, `nvdata`, `nvcfg`, `proinfo`,
+  or `persist`.
+- "waiting for any device" in fastbootd: Install Android fastboot USB
+  driver in Windows Device Manager or try another USB cable/port.
+- Bounces to TWRP (`init_user0_failed`): In TWRP tap
+  Wipe -> Format Data -> type `yes` -> Reboot System.
+- First boot takes 3-6 minutes. Do not unplug USB during flashing.
+- Extra root/unroot files & docs:
+  https://sourceforge.net/projects/project-realmepad/files/05_Root_And_Optional_Tools/
+====================================================================

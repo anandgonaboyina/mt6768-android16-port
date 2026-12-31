@@ -1,0 +1,18 @@
+# Never commit ROM images, binaries, APKs, archives, or private keys
+*.img
+*.zip
+*.tar
+*.tar.*
+*.apk
+*.jar
+*.dex
+*.so
+*.apex
+*.mp4
+*.log
+*.gz
+*keybox*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
